@@ -51,6 +51,14 @@ main{padding:70px 0}
 .result-row .arrow{color:var(--kelp-deep);font-size:1.25rem;font-weight:900}
 .result-row .after{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:1.5rem;color:var(--deep)}
 .result-row p{font-size:.9rem;color:var(--ink-soft);max-width:640px}
+.result-row p+p,.result-row .steps+p{margin-top:12px}
+.result-row .steps-title{font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:.95rem;color:var(--deep);margin:22px 0 10px}
+.result-row .steps{list-style:none;max-width:640px;position:relative;padding-left:26px}
+.result-row .steps::before{content:"";position:absolute;left:6px;top:20px;bottom:16px;width:2px;background:linear-gradient(var(--shallow),var(--kelp))}
+.result-row .steps li{position:relative;font-size:.9rem;color:var(--ink);padding:5px 0}
+.result-row .steps li::before{content:"";position:absolute;left:-25px;top:13px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--mid)}
+.result-row .steps li.goal{font-weight:700;color:var(--deep)}
+.result-row .steps li.goal::before{background:var(--sun);border-color:var(--sun-deep)}
 .trust-row{display:flex;gap:clamp(24px,5vw,56px);margin-top:46px;flex-wrap:wrap}
 .trust-stat b{display:block;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:2rem;color:var(--deep)}
 .trust-stat span{font-size:.8rem;color:var(--ink-soft);letter-spacing:.03em}
@@ -96,14 +104,32 @@ h1,h2,h3,.faq-q,.arrow-row{word-break:auto-phrase;line-break:strict}
 <main>
   <div class="wrap">
     <div class="result-row">
-      <div class="subject zen">実績例①・英語</div>
+      <div class="subject zen">実績例①・英検2級</div>
+      <div class="arrow-row">
+        <span class="before">英検2級 不合格</span><span class="arrow">→</span><span class="after">入塾から5か月で英検2級 合格</span>
+      </div>
+      <p>週1回、火曜日の90分。KATEぷらで英検2級の対策をしてきた高校3年生が、英検2級に合格しました。</p>
+      <div class="steps-title">合格までの道のり</div>
+      <ul class="steps">
+        <li>文法をひとつずつ固めるところからスタート</li>
+        <li>英検に合わせて、その子のためのプリントを作る形に切り替え</li>
+        <li>英文要約は「型」から集中して練習</li>
+        <li>1回目の2級は届かず。新しく書かせるより、自分のまちがいから作る復習プリントで弱点をつぶす</li>
+        <li>一次試験を突破</li>
+        <li class="goal">本番と同じ流れの模擬面接をくり返し、二次面接にも合格</li>
+      </ul>
+      <p>一度届かなかったところから、あきらめずに積み上げての合格です。</p>
+      <p>KATEぷらでは、生徒が実際にまちがえたところから、その子のためのプリントを作ります。英作文や要約は、まず「型」を身につけてから、自分の答案を直す練習をくり返します。</p>
+    </div>
+    <div class="result-row">
+      <div class="subject zen">実績例②・英語</div>
       <div class="arrow-row">
         <span class="before">定期テスト30点台</span><span class="arrow">→</span><span class="after">6ヶ月後に英検準2級 合格</span>
       </div>
       <p>英語が苦手だった生徒さん。プロの目線でつまずきを分析し、基礎から徹底的に演習した結果、短期間で飛躍的に向上しました。</p>
     </div>
     <div class="result-row">
-      <div class="subject zen">実績例②・社会／数学</div>
+      <div class="subject zen">実績例③・社会／数学</div>
       <div class="arrow-row">
         <span class="before">40点台</span><span class="arrow">→</span><span class="after">安定して60点台へ</span>
       </div>
